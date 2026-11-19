@@ -33,13 +33,16 @@ let
         screen_width="$(${jaq} .screen.currentSize.width <<<"$kscreen_output")"
         screen_name="$(${jaq} --raw-output '.outputs.[] | select(.enabled) | .name' <<<"$kscreen_output")"
 
-          if (( screen_width != 1920 )) ||
-                [[ $screen_name = eDP-* ]] ||
-                [[ $screen_name = Unknown-* ]]; then
-              ${konsole} --profile "$background"
-          else
-              ${konsole} --profile "$background-10pt"
-          fi
+        declare profile
+        if (( screen_width != 1920 )) ||
+              [[ $screen_name = eDP-* ]] ||
+              [[ $screen_name = Unknown-* ]]; then
+            profile="$background"
+        else
+            profile="$background-10pt"
+        fi
+
+        exec -a "$0" ${konsole} --profile "$profile"
       '';
   };
 

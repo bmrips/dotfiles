@@ -13,7 +13,7 @@ let
       preferLocalBuild = true;
     };
     runtimeInputs = with pkgs; [
-      gnugrep
+      gnused
       jaq
       kdePackages.konsole
       kdePackages.kscreen
@@ -22,11 +22,11 @@ let
       let
         # Interpolate binaries directly instead of listing them binaries in
         # `runtimeInputs` since they otherwise leak into the shell.
-        grep = lib.getExe pkgs.gnugrep;
         jaq = lib.getExe pkgs.jaq;
         konsole = lib.getExe pkgs.kdePackages.konsole;
         kscreenctl = "${pkgs.kdePackages.kscreen}/bin/kscreenctl";
         kscreen-console = "${pkgs.kdePackages.kscreen}/bin/kscreen-console";
+        sed = lib.getExe pkgs.gnused;
       in
       /* bash */ ''
         background=''${1-Dark}
@@ -42,7 +42,7 @@ let
 
         suffix="$(
           ${kscreen-console} json |
-            ${grep} '^[ {}]' |
+            ${sed} -n '/^{/,$p' | # skip everything before the JSON document
             ${jaq} -r "$compute_suffix" --arg screen "$active_screen"
         )"
 

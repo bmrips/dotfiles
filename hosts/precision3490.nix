@@ -51,7 +51,7 @@
   #
   # Do NOT change this value unless you have manually inspected all the changes
   # it would make to your configuration, and migrated your data accordingly.
-  system.stateVersion = "26.11";
+  system.stateVersion = "27.05";
 
   home-manager.users.${user}.programs.plasma.input.touchpads = [
     {

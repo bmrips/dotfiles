@@ -12,7 +12,6 @@ python3Packages.buildPythonApplication (finalAttrs: {
   pname = "bt-dualboot";
   version = "1.0.1";
   format = "pyproject";
-  strictDeps = true;
 
   src = fetchFromGitHub {
     owner = "x2es";

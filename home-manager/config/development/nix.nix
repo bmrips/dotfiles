@@ -10,6 +10,8 @@
 
   config = lib.mkIf config.development.nix.enable {
     home.packages = with pkgs; [
+      deadnix
+      defaults.statix
       nil
       nixfmt
     ];

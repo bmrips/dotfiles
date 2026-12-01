@@ -20,6 +20,8 @@ let
     ];
     text =
       let
+        # Interpolate binaries directly instead of listing them binaries in
+        # `runtimeInputs` since they otherwise leak into the shell.
         grep = lib.getExe pkgs.gnugrep;
         jaq = lib.getExe pkgs.jaq;
         konsole = lib.getExe pkgs.kdePackages.konsole;

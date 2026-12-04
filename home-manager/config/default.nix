@@ -159,6 +159,7 @@ in
   programs.neovim.enable = true;
   programs.nix-index-database.comma.enable = true;
   programs.nix-your-shell.enable = true;
+  programs.opencode.enable = true;
   programs.readline.enable = true;
   programs.ripgrep-all.enable = true;
   programs.ripgrep.enable = true;

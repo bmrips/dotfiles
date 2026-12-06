@@ -9,7 +9,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - uses: cachix/install-nix-action@3dc140bfc76c49fbd4dd958429132e3746bcb086
+      - uses: NixOS/nix-installer-action@525a109640dd0e2661aece85cabc342927c86c4e
       - name: Create passwords database stub for the installer image
         run: |
           sudo mkdir -p /home/bmr/Documents

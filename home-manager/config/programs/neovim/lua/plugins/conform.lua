@@ -5,7 +5,7 @@ return {
   event = 'BufWritePre',
   cmd = 'ConformInfo',
   init = function()
-    vim.opt.formatexpr = "v:lua.require'conform'.formatexpr()"
+    vim.opt.formatexpr = require('conform').formatexpr
   end,
 
   ---@module 'conform'

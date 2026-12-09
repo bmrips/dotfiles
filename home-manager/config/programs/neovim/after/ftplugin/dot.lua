@@ -8,7 +8,7 @@ local augroup = vim.api.nvim_create_augroup('dot', { clear = true })
 vim.api.nvim_create_autocmd('QuickFixCmdPre', {
   desc = 'Write the buffer before compiling',
   group = augroup,
-  buffer = 0,
+  buf = 0,
   callback = function()
     vim.cmd.update()
   end,

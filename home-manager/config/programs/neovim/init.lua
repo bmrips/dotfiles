@@ -9,7 +9,7 @@ opt.exrc = true
 opt.fillchars = 'fold: ,foldopen:,foldsep: ,foldclose:'
 opt.foldlevelstart = 99
 opt.foldmethod = 'marker'
-opt.foldtext = "v:lua.require'fold'.text(v:foldstart)"
+opt.foldtext = require('fold').text
 opt.formatoptions:remove 't'
 opt.grepformat = '%f:%l:%c:%m'
 opt.ignorecase = true
@@ -60,7 +60,7 @@ vim.diagnostic.config {
 vim.api.nvim_create_autocmd('TextYankPost', {
   desc = 'Highlight yanked text',
   callback = function()
-    vim.highlight.on_yank()
+    vim.hl.hl_op()
   end,
 })
 
@@ -169,7 +169,7 @@ vim.api.nvim_create_autocmd('LspAttach', {
 
     if client_supports 'textDocument/foldingRange' then
       local win = vim.api.nvim_get_current_win()
-      vim.wo[win][0].foldexpr = 'v:lua.vim.lsp.foldexpr()'
+      vim.wo[win][0].foldexpr = vim.lsp.foldexpr
     end
 
     nest.applyKeymaps {

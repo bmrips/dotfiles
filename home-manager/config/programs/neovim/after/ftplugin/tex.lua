@@ -40,7 +40,7 @@ if tex.bufIsDocument(0) and not has_texlab and has_make then
   vim.api.nvim_create_autocmd('BufWritePost', {
     desc = 'Compile the document on save',
     group = augroup,
-    buffer = 0,
+    buf = 0,
     callback = function()
       vim.api.nvim_exec_autocmds('QuickFixCmdPre', {
         pattern = vim.api.nvim_buf_get_name(0),
@@ -54,7 +54,7 @@ end
 vim.api.nvim_create_autocmd('QuickFixCmdPre', {
   desc = 'Write all TeX buffers before compiling',
   group = augroup,
-  buffer = 0,
+  buf = 0,
   callback = function(args)
     vim.cmd.bufdo 'if expand("%:e") =~# "tex|sty|cls|bib|pgf" | update | endif'
     vim.api.nvim_set_current_buf(args.buf)
@@ -78,7 +78,10 @@ require('nest').applyKeymaps {
     }},
     { '<C-e>',
       function()
-        vim.ui.input({ prompt = 'Environment: ' }, tex.createEnvironment)
+        vim.ui.input({
+          prompt = 'Environment: ',
+          scope = 'cursor',
+        }, tex.createEnvironment)
       end,
       desc = 'Create an environment',
       mode = 'i',

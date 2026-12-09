@@ -116,13 +116,6 @@ return {
     backward = '[',
     forward = ']',
     operations = function(h)
-      h:text_manipulation {
-        key = 'C',
-        line_key = true,
-        desc = '{Escape|Unescape} strings (C escape rules)',
-        backward = require('impairative.helpers').encode_string,
-        forward = require('impairative.helpers').decode_string,
-      }
       h:function_pair {
         key = 'd',
         desc = '{Previous|Next} diagnostic',

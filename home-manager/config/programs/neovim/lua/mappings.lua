@@ -6,6 +6,8 @@ return {
         vim.cmd.nohlsearch()
         vim.cmd.diffupdate()
         vim.cmd.mode() -- clear and redraw the screen
+        local mc_ns = vim.api.nvim_create_namespace('nvim.multicursor')
+        vim.api.nvim_buf_clear_namespace(0, mc_ns, 0, -1)
         Snacks.notifier.hide()
       end,
       desc = 'Clear screen and redraw',
@@ -93,7 +95,7 @@ return {
       },
       { 'o',
         function()
-          vim.g.operatorfunc = function()
+          vim.opt.operatorfunc = function()
             local start_row, _ = unpack(vim.api.nvim_buf_get_mark(0, '['))
             local stop_row, _ = unpack(vim.api.nvim_buf_get_mark(0, ']'))
             vim.cmd.sort {
@@ -101,8 +103,6 @@ return {
               range = { start_row, stop_row },
             }
           end
-
-          vim.opt.operatorfunc = 'v:lua.vim.g.operatorfunc'
           return 'g@'
         end,
         desc = 'Sort',

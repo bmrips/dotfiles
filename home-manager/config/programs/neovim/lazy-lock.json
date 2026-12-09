@@ -1,15 +1,15 @@
 {
   "blink.cmp": {
     "branch": "main",
-    "commit": "3d3631f641e6e9b60066f269f435d23c524ceeb0"
+    "commit": "548789e0c5c799405d78fca3c89b2f855c1e5d10"
   },
   "blink.lib": {
     "branch": "main",
-    "commit": "fd9a48ebbe6ec30d5dfcc5b42c243941ccdca1aa"
+    "commit": "e53ebc7dbb1794c97788c85c7c6100c0403ff586"
   },
   "conform.nvim": {
     "branch": "master",
-    "commit": "016802de402556da54c36bd7359b441266b01cdd"
+    "commit": "3b3a6a296e1bb25ae31d7f41db53be7913a3ed82"
   },
   "dial.nvim": {
     "branch": "master",
@@ -45,7 +45,7 @@
   },
   "leap.nvim": {
     "branch": "main",
-    "commit": "277e04fad21e3af05a55cc414757b09a704f2a92"
+    "commit": "2f71549c519d8c047b3e3fd3c42261a6981998bc"
   },
   "live-preview.nvim": {
     "branch": "main",
@@ -89,11 +89,11 @@
   },
   "nvim-lint": {
     "branch": "master",
-    "commit": "52107ce2076a27a285af781248e2c59bad817cd0"
+    "commit": "6bf29b9dbdad60b38b489b23309c22ba6d4c915a"
   },
   "nvim-lspconfig": {
     "branch": "master",
-    "commit": "4648fd8ba5c678d7e2db75ae44ffac269bb589d8"
+    "commit": "06aa01dd2fbc5ae0b0da17789c04d1a2c793e731"
   },
   "nvim-surround": {
     "branch": "main",
@@ -109,7 +109,7 @@
   },
   "nvim-web-devicons": {
     "branch": "master",
-    "commit": "0dc0cfb0c6858041174a53c7aa4adaf65e994b3c"
+    "commit": "ff24e6b2dca4468aceb55418aa6938273dadb8eb"
   },
   "pantran.nvim": {
     "branch": "deepl-authentication",
@@ -141,11 +141,11 @@
   },
   "smart-splits.nvim": {
     "branch": "master",
-    "commit": "d3617de050f58e6f1f924b1401fba7677517c196"
+    "commit": "12e3fed9727567309770ff81083a380ad73912ec"
   },
   "snacks.nvim": {
     "branch": "main",
-    "commit": "882c996cf28183f4d63640de0b4c02ec886d01f2"
+    "commit": "e620d0144be6c3fba16026e94a98d4a56d56f1d1"
   },
   "targets.vim": {
     "branch": "master",
@@ -165,7 +165,7 @@
   },
   "trouble.nvim": {
     "branch": "main",
-    "commit": "bd67efe408d4816e25e8491cc5ad4088e708a69a"
+    "commit": "2013559c707ee997a205b29fb21cdde058bb9ad7"
   },
   "vim-clean": {
     "branch": "main",

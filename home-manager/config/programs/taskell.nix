@@ -26,6 +26,7 @@ let
         name="$(basename "''${1-$PWD}")"
         file="$HOME/Cloud/taskell/$name.md"
       fi
+      echo "Using $file"
       exec -a "$0" taskell "$file"
     '';
   };

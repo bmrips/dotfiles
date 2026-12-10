@@ -18,7 +18,7 @@ let
     };
     text = /* bash */ ''
       declare file
-      if [[ -r taskell.md && -z $1 ]]; then
+      if [[ -r taskell.md && -z ''${1-} ]]; then
         file="./taskell.md"
       elif [[ -f ''${1-} ]]; then
         file="$1"

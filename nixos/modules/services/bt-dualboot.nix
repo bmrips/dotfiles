@@ -62,7 +62,7 @@ in
         Type = "oneshot";
         RemainAfterExit = true;
         ExecStop =
-          "${lib.getExe pkgs.bt-dualboot} --sync-all"
+          "${lib.getExe cfg.package} --sync-all"
           + (if cfg.registryBackups.enable then " --backup" else " --no-backup")
           + lib.optionalString (cfg.mountPoint != null) " --win ${cfg.mountPoint}";
       };

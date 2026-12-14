@@ -4,12 +4,12 @@
   # Use @vhrabar's fork since it is maintained and handles BLE devices.
   services.bt-dualboot.package = pkgs.bt-dualboot.overridePythonAttrs (
     finalAttrs: old: {
-      version = "0.1.5";
+      version = "0.2.0";
       src = pkgs.fetchFromGitHub {
         owner = "vhrabar";
         repo = "bt-dualboot";
         tag = "v${finalAttrs.version}";
-        hash = "sha256-u1RevKtgbWAoTh8Nx7Hyr5sJdiPkYN261DyCIRBdpmQ=";
+        hash = "sha256-eSyPpMjbgvlfYACD/yIsdzEewVlrhOyQs1Be6GpjPFs=";
       };
       build-system = [ pkgs.python3Packages.hatchling ];
       meta = old.meta // {

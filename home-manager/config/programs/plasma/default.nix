@@ -40,7 +40,7 @@ lib.mkMerge [
         layouts = [
           {
             layout = "us";
-            variant = "intl-unicode";
+            variant = "altgr-intl";
           }
         ];
         options = [

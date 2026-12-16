@@ -46,7 +46,6 @@ lib.mkMerge [
         options = [
           "altwin:swap_lalt_lwin"
           "ctrl:swapcaps"
-          "eurosign:e"
           "grp:shifts_toggle"
           "grp_led:scroll" # Use scroll lock LED to indicate the layout
         ];

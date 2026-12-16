@@ -155,8 +155,10 @@ in
     keyboards.default = {
       ids = [ "*" ];
       settings.main = {
-        # Swap left Ctrl and Caps Lock
-        capslock = "leftcontrol";
+        # Caps Lock key: tap = Esc, hold = Ctrl
+        capslock = "overload(control, esc)";
+
+        # Left Ctrl becomes Caps Lock
         leftcontrol = "capslock";
 
         # Swap left Alt and left Meta

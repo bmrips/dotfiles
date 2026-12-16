@@ -150,6 +150,22 @@ in
 
   services.logind.settings.Login.HandlePowerKey = "ignore";
 
+  services.keyd = {
+    enable = true;
+    keyboards.default = {
+      ids = [ "*" ];
+      settings.main = {
+        # Swap left Ctrl and Caps Lock
+        capslock = "leftcontrol";
+        leftcontrol = "capslock";
+
+        # Swap left Alt and left Meta
+        leftalt = "layer(meta)";
+        leftmeta = "layer(alt)";
+      };
+    };
+  };
+
   system.configurationRevision =
     let
       mkSourceInfo = info: info.shortRev or "${info.dirtyShortRev or "dirty"}.${info.lastModifiedDate}";

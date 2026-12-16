@@ -44,8 +44,6 @@ lib.mkMerge [
           }
         ];
         options = [
-          "altwin:swap_lalt_lwin"
-          "ctrl:swapcaps"
           "grp:shifts_toggle"
           "grp_led:scroll" # Use scroll lock LED to indicate the layout
         ];
@@ -67,8 +65,8 @@ lib.mkMerge [
 
       # Rebind mouse buttons for Evoluent VerticalMouse
       configFile.kcminputrc."ButtonRebinds/Mouse" = {
-        ExtraButton1 = "Key,Meta+Right";
-        ExtraButton3 = "Key,Meta+Left";
+        ExtraButton1 = "Key,Alt+Right";
+        ExtraButton3 = "Key,Alt+Left";
       };
 
       krunner = {

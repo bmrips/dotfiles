@@ -150,11 +150,6 @@ in
 
   services.logind.settings.Login.HandlePowerKey = "ignore";
 
-  services.xserver.xkb = {
-    layout = "us,de";
-    options = "grp:shifts_toggle,eurosign:e,ctrl:swapcaps,altwin:swap_alt_win";
-  };
-
   system.configurationRevision =
     let
       mkSourceInfo = info: info.shortRev or "${info.dirtyShortRev or "dirty"}.${info.lastModifiedDate}";

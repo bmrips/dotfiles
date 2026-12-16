@@ -57,8 +57,8 @@ vim.diagnostic.config {
   },
 }
 
-vim.api.nvim_create_autocmd('TextYankPost', {
-  desc = 'Highlight yanked text',
+vim.api.nvim_create_autocmd({ 'TextPutPost', 'TextYankPost' }, {
+  desc = 'Highlight yanked/put text',
   callback = function()
     vim.hl.hl_op()
   end,

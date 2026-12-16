@@ -136,7 +136,12 @@ return {
             action = '<Cmd>Lazy<CR>',
             enabled = package.loaded.lazy ~= nil,
           },
-          { icon = ' ', key = 'q', desc = 'Quit', action = '<Cmd>q<CR>' },
+          {
+            icon = ' ',
+            key = 'q',
+            desc = 'Quit',
+            action = '<Cmd>q<CR>',
+          },
         },
       },
     },

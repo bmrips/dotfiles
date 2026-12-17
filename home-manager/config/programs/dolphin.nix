@@ -77,6 +77,7 @@ lib.mkMerge [
       icons = "Ctrl+1";
       compact = "Ctrl+2";
       details = "Ctrl+3";
+      columns = "Ctrl+4";
       view_zoom_in = [
         "Ctrl++"
         "Ctrl+="
@@ -122,6 +123,7 @@ lib.mkMerge [
     ];
 
     programs.plasma.configFile.dolphinrc = {
+      ColumnsMode.PreviewSize = 16;
       ContextMenu = {
         ShowAddToPlaces = false;
         ShowViewMode = false;

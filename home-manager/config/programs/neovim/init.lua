@@ -57,14 +57,6 @@ vim.diagnostic.config {
   },
 }
 
-vim.api.nvim_create_autocmd('QuickFixCmdPost', {
-  desc = 'Open the quickfix and location list windows automatically',
-  callback = function(info)
-    local openLoclist = info.match:sub(1, 1) == 'l'
-    vim.cmd[openLoclist and 'lopen' or 'copen']()
-  end,
-})
-
 vim.api.nvim_create_autocmd('TextYankPost', {
   desc = 'Highlight yanked text',
   callback = function()

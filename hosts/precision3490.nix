@@ -31,7 +31,6 @@
 
   boot = {
     initrd.availableKernelModules = [ "aesni_intel" ];
-    kernelParams = [ "retbleed=stuff" ];
     lanzaboote.enable = true;
   };
 

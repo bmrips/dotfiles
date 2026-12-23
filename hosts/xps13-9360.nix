@@ -30,7 +30,6 @@
       "usbhid"
       "xhci_pci"
     ];
-    kernelParams = [ "retbleed=stuff" ];
     lanzaboote.enable = true;
   };
 

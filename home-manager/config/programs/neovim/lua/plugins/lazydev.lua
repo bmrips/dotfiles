@@ -1,14 +1,12 @@
 ---@module 'lazy.types'
 ---@type LazyPluginSpec
 return {
-  'bmrips/lazydev.nvim',
-  branch = 'emmylua-support',
+  'folke/lazydev.nvim',
   ft = 'lua',
   opts = {
     library = {
-      -- See the configuration section for more details
-      -- Load luvit types when the `vim.uv` word is found
-      { path = '${3rd}/luv/library', words = { 'vim%.uv' } },
+      -- Load nvim-lspconfig's generated types for `lspconfig.settings.*` annotations.
+      { path = 'nvim-lspconfig/lua/lspconfig/types/lsp', words = { 'lspconfig%.settings%.' } },
     },
   },
   specs = {

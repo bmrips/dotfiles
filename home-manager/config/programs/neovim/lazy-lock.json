@@ -1,7 +1,7 @@
 {
   "blink.cmp": {
     "branch": "main",
-    "commit": "548789e0c5c799405d78fca3c89b2f855c1e5d10"
+    "commit": "450825b13c2a0053ce045c7401593e55343aa8db"
   },
   "blink.lib": {
     "branch": "main",
@@ -40,12 +40,12 @@
     "commit": "306a05526ada86a7b30af95c5cc81ffba93fef97"
   },
   "lazydev.nvim": {
-    "branch": "emmylua-support",
-    "commit": "0fd6a934c7271989c8cc91d8e5c8a078d8137c33"
+    "branch": "main",
+    "commit": "0583847fc59842925555f133113fe920dbce07c8"
   },
   "leap.nvim": {
     "branch": "main",
-    "commit": "12480c437552fdcfa170cfb50bd7515682bf67a8"
+    "commit": "dbf9da73d1c70716a674fe3aafd1afa51a11bd23"
   },
   "live-preview.nvim": {
     "branch": "main",
@@ -65,7 +65,7 @@
   },
   "nvim-autopairs": {
     "branch": "master",
-    "commit": "3172f40c16563db871a58f20d205c710ad782311"
+    "commit": "f44225babc62e66ab77e4a9ab3af5223cbe518e4"
   },
   "nvim-better-n": {
     "branch": "master",
@@ -93,7 +93,7 @@
   },
   "nvim-lspconfig": {
     "branch": "master",
-    "commit": "f196f193519c804a86a0bf84d31663c3e80f6625"
+    "commit": "69e09c3172550c5c345ebdde6e57e9967733c0d9"
   },
   "nvim-surround": {
     "branch": "main",
@@ -141,7 +141,7 @@
   },
   "smart-splits.nvim": {
     "branch": "master",
-    "commit": "6bca1b7ce2760d43e1cb0dc1d546184b4b67d373"
+    "commit": "3dac2b045fa6c7decd9ce0403df58eeb99397be0"
   },
   "snacks.nvim": {
     "branch": "main",

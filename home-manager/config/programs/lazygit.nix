@@ -44,6 +44,7 @@
         };
       };
       promptToReturnFromSubprocess = false;
+      update.method = "never";
     }
 
     (lib.mkIf config.programs.delta.enable {

@@ -2,7 +2,7 @@
 
 {
   programs.signal-desktop = {
-    autostart = true;
+    autostart = config.xdg.autostart.enable;
     config = {
       mediaPermissions = true;
       mediaCameraPermissions = true;

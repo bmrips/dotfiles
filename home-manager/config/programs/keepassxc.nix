@@ -23,7 +23,7 @@ in
 
   config = lib.mkMerge [
     {
-      programs.keepassxc.autostart = true;
+      programs.keepassxc.autostart = config.xdg.autostart.enable;
 
       programs.keepassxc.settings = {
         Browser.Enabled = true;

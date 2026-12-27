@@ -1,7 +1,7 @@
 { config, lib, ... }:
 
 {
-  programs.slack.autostart = true;
+  programs.slack.autostart = config.xdg.autostart.enable;
 
   programs.plasma = lib.mkIf config.programs.slack.enable {
     configFile.plasmanotifyrc."Applications/slack".ShowInHistory = false;

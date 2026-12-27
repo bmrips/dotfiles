@@ -137,7 +137,7 @@
           # We use `writeShellApplication` instead.
           pre-commit.settings.hooks.shellcheck.enable = false;
 
-          treefmt.programs.mdformat.plugins = ps: [
+          wrapperOverrides.mdformat.plugins = ps: [
             ps.mdformat-gfm
             ps.mdformat-gfm-alerts
           ];

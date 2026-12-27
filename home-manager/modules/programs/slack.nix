@@ -33,7 +33,25 @@ in
   };
 
   config = lib.mkIf cfg.enable {
+    assertions = [
+      {
+        assertion = cfg.autostart -> config.xdg.autostart.enable;
+        message = ''
+          {option}`xdg.autostart.enable` has to be enabled in order for
+          {option}`programs.slack.autostart` to be effective.
+        '';
+      }
+      {
+        assertion = cfg.autostart -> cfg.package != null;
+        message = ''
+          {option}`programs.slack.autostart` requires {option}`programs.slack.package` to be
+          non-null for the installation of the desktop entry.
+        '';
+      }
+    ];
+
     home.packages = [ cfg.package ];
+
     xdg.autostart.entries = lib.mkIf cfg.autostart [ minimizedSlack ];
   };
 

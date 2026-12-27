@@ -394,6 +394,7 @@ lib.mkMerge [
         "services/signal.desktop"._launch = "Meta+M";
         "services/slack.desktop"._launch = "Meta+,";
         "services/spotify.desktop"._launch = "Launch (9)";
+        "services/zapfast.desktop"._launch = "Meta+N";
         "services/zotero.desktop"._launch = "Launch (7)";
       };
 

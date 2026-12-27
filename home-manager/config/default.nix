@@ -167,6 +167,7 @@ in
   programs.taskell.enable = true;
   programs.translate-shell.enable = true;
   programs.yazi.enable = true;
+  programs.zapfast.enable = true;
   programs.zoxide.enable = true;
   programs.zsh.enable = true;
 
